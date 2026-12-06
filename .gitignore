@@ -1,0 +1,31 @@
+# Build outputs
+build/
+*.exe
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Local user configs & paths
+*.ini
+*.log
+
+# Video / wallpaper media files
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wmv
+*.webm
+*.png.bak
+
+# Visual Studio / IDE
+.vs/
+*.user
+*.suo
+*.sln.docstates
+.vscode/
+Thumbs.db
+Desktop.ini
